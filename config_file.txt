@@ -1,0 +1,3 @@
+/home/users/sdi2000059/Programs/SYSPRO/test1 /home/users/sdi2000059/Programs/SYSPRO/backup_test1
+/home/users/sdi2000059/Programs/SYSPRO/test2 /home/users/sdi2000059/Programs/SYSPRO/backup_test2
+

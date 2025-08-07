@@ -1,0 +1,9 @@
+{
+    "files.associations": {
+        "signal.h": "c",
+        "stdlib.h": "c",
+        "errno.h": "c",
+        "inotify.h": "c",
+        "wait.h": "c"
+    }
+}
